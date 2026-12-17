@@ -1,0 +1,30 @@
+---
+title: Oxaide Singapore Corporate Registry & Insolvency Benchmark
+homepage: https://github.com/leewenjie/oxaide-mcp
+category: Finance
+description: Open sample dataset and 100-question ground-truth benchmark derived from Singapore public corporate registries (ACRA 2.14M entities, Singapore Government Gazette High Court insolvency alerts, BCA contractor registrations, and GeBIZ procurement awards) with SHA-256 checksums and a zero-auth MCP endpoint.
+version: "2026.12"
+keywords: singapore, acra, kyb, corporate-registry, insolvency, egazette, gebiz, bca, finance
+image:
+temporal: 2026-11/2026-12
+spatial: Singapore
+access_level: public
+copyrights: Singapore Open Data Licence v1.0 / MIT
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://hillmerehouse.com/data/oxaide-sg-kyb-benchmark/
+language: en
+license: MIT
+publisher:
+  - name: Hillmere Private Limited (Oxaide Research)
+    web: https://oxaide.com
+organization:
+  - name: Oxaide Research
+    web: https://oxaide.com
+issued_time: "2026-12-17"
+sources:
+  - name: GitHub Open Benchmark and Sample CSVs
+    access_url: https://github.com/leewenjie/oxaide-mcp/tree/main/samples/2026-12-17
+  - name: Public MCP Endpoint (Zero Auth Tools)
+    access_url: https://oxaide.com/mcp
